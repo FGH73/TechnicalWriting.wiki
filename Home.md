@@ -1,6 +1,6 @@
 ### Heading 4 - TOC
 # Table of Contents
-1. [My table](#MyTables)
+1. [My tables](#MyTables)
 2. [My mail](#MyMail)
 
 # Heading 1 - some text
