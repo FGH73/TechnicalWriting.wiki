@@ -1,7 +1,7 @@
 
 Welcome to the Technical Writing wiki!
 
-### Heading 4 - TOC
+
 # Table of Contents
 1. [My tables](#MyTables)
 2. [My mail](#MyMail)
