@@ -1,6 +1,7 @@
+
 # Heading 1
 
-Here is my text.
+Welcome to the Technical Writing wiki!
 
 
 ## Heading 2
@@ -18,4 +19,5 @@ Here is my text.
 ### Heading 3
 
 
-Welcome to the Technical Writing wiki!
+
+
