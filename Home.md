@@ -1,6 +1,6 @@
 ### Heading 4 - TOC
 # Table of Contents
-1. [My table](#MyTable)
+1. [My table](#MyTables)
 2. [My mail](#MyMail)
 
 # Heading 1 - some text
@@ -8,7 +8,7 @@
 Welcome to the Technical Writing wiki!
 
 
-## MyTable
+## MyTables
 | col1 | col2 | col3 |
  --- | --- | ---
 | col1 test | col2 text | col3 text |
